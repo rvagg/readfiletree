@@ -1,3 +1,9 @@
+## [2.1.15](https://github.com/rvagg/readfiletree/compare/v2.1.14...v2.1.15) (2026-12-02)
+
+### Trivial Changes
+
+* **deps-dev:** bump semantic-release from 25.0.9 to 26.0.1 ([#25](https://github.com/rvagg/readfiletree/issues/25)) ([62f7ca4](https://github.com/rvagg/readfiletree/commit/62f7ca49be50267ee3dede16ec520d59189500bd))
+
 ## [2.1.14](https://github.com/rvagg/readfiletree/compare/v2.1.13...v2.1.14) (2026-11-02)
 
 ### Trivial Changes

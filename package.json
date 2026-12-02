@@ -9,7 +9,7 @@
     "serialize",
     "deserialize"
   ],
-  "version": "2.1.14",
+  "version": "2.1.15",
   "main": "readfiletree.js",
   "type": "module",
   "exports": "./readfiletree.js",
